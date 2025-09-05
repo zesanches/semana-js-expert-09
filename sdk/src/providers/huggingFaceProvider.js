@@ -11,7 +11,7 @@ export class HuggingFaceProvider {
   constructor(model, token) {
     this.#model = "meta-llama/Llama-3.1-8B-Instruct";
     this.#apiUrl = `https://api-inference.huggingface.co/models/${this.#model}`;
-    this.#token = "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";
+    this.#token = process.env.HF_TOKEN;
   }
 
   async init(initialPrompt) {
